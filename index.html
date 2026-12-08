@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Motion-Language Alignment Without Paired Motion-Text Supervision</title>
+  <title>VMLA: Motion-Language Alignment Without Paired Motion-Text Supervision</title>
   <meta name="description" content="VMLA learns motion–language embeddings without paired motion–text annotations by transferring knowledge from a frozen video–language model via motion–video pairs.">
   <meta name="keywords" content="motion-language embedding, human motion, text-to-motion retrieval, motion-to-text retrieval, video-language model, knowledge transfer, zero-shot, VMLA, KLG">
   <meta name="author" content="Kaname Yokoyama, Norimichi Ukita">
@@ -13,8 +13,8 @@
 
   <!-- Open Graph / Twitter (assumes https://irajisamurai.github.io/vmla/) -->
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Toyota Technological Institute">
-  <meta property="og:title" content="Motion-Language Alignment Without Paired Motion-Text Supervision">
+  <meta property="og:site_name" content="VMLA">
+  <meta property="og:title" content="VMLA: Motion-Language Alignment Without Paired Motion-Text Supervision">
   <meta property="og:description" content="VMLA learns motion–language embeddings without paired motion–text annotations by transferring knowledge from a frozen video–language model via motion–video pairs.">
   <meta property="og:url" content="https://irajisamurai.github.io/vmla/">
   <meta property="og:image" content="https://irajisamurai.github.io/vmla/static/images/social_preview.png">
@@ -22,7 +22,7 @@
   <meta property="og:image:height" content="630">
   <meta property="article:published_time" content="2026-12-04T00:00:00.000Z">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Motion-Language Alignment Without Paired Motion-Text Supervision">
+  <meta name="twitter:title" content="VMLA: Motion-Language Alignment Without Paired Motion-Text Supervision">
   <meta name="twitter:description" content="VMLA learns motion–language embeddings without paired motion–text annotations by transferring knowledge from a frozen video–language model via motion–video pairs.">
   <meta name="twitter:image" content="https://irajisamurai.github.io/vmla/static/images/social_preview.png">
 
@@ -33,6 +33,7 @@
   <meta name="citation_publication_date" content="2026/12/04">
   <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2612.06960">
 
+  <link rel="canonical" href="https://irajisamurai.github.io/vmla/">
   <link rel="icon" type="image/svg+xml" href="static/images/favicon.svg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -223,7 +224,7 @@
         </div>
         <figure class="fig reveal">
           <a class="plate plate-link" href="static/images/fig/figure_1_abstract_ver4.png" target="_blank" rel="noopener">
-            <img src="static/images/fig/figure_1_abstract_ver4.png" loading="lazy"
+            <img src="static/images/fig/figure_1_abstract_ver4.png" width="1652" height="896" loading="lazy" decoding="async"
                  alt="(a) Conventional methods directly align motion and text using costly motion–text pairs. (b) VMLA aligns a motion encoder to a frozen video–language model using only motion–video pairs.">
           </a>
           <figcaption><b>Direct vs. indirect alignment.</b> Conventional methods need costly captions; VMLA needs only motion–video pairs.</figcaption>
@@ -345,7 +346,7 @@
 
       <figure class="fig reveal" style="margin-top:36px">
         <a class="plate plate-link" href="static/images/fig/figure_2_proposed_method_ver8.png" target="_blank" rel="noopener">
-          <img src="static/images/fig/figure_2_proposed_method_ver8.png" loading="lazy"
+          <img src="static/images/fig/figure_2_proposed_method_ver8.png" width="2000" height="832" loading="lazy" decoding="async"
                alt="Overview of the proposed method: (a) unified skeleton and motion encoder, (b) video-mediated alignment with a Frozen-Teacher Bank, (c) Kinematic-to-Language Grounding, (d) inference with CSLS.">
         </a>
         <span class="zoom-hint">Tap to enlarge</span>
@@ -447,7 +448,7 @@
         <p class="panel-title">Scaling with more motion data</p>
         <p class="table-note">Because no captions are required, adding heterogeneous 2D/3D datasets steadily improves R@1.</p>
         <div class="plate">
-          <img src="static/images/fig/figure_3_scaling_ver4.png" loading="lazy"
+          <img src="static/images/fig/figure_3_scaling_ver4.png" width="1731" height="659" loading="lazy" decoding="async"
                alt="R@1 increases as datasets are added: (a) in-domain retrieval on HumanML3D, (b) zero-shot retrieval on SnapMoGen.">
         </div>
       </div>
