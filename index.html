@@ -45,6 +45,8 @@
   <script>document.documentElement.classList.add('js');</script>
   <script defer src="static/js/fontawesome.all.min.js"></script>
   <script defer src="static/js/index.js"></script>
+  <script defer src="static/data/qualitative.js"></script>
+  <script defer src="static/js/explorer.js"></script>
 
   <script type="application/ld+json">
   {
@@ -480,70 +482,15 @@
       </div>
     </details>
 
-    <!-- Qualitative -->
+    <!-- Qualitative (interactive; data: static/data/qualitative.js) -->
     <div class="block" id="qualitative">
       <div class="reveal">
         <p class="eyebrow">Qualitative</p>
-        <h3 style="margin-top:12px">Retrieval and classification examples</h3>
+        <h3 style="margin-top:12px">Explore the results</h3>
+        <p class="ex-intro">Browse retrieval and classification results by sample. All clips loop in sync so motions can be compared side by side.</p>
       </div>
-
-      <div class="seg reveal" role="tablist" aria-label="Qualitative examples">
-        <button role="tab" aria-selected="true" data-tab="q-t2m">Text → Motion</button>
-        <button role="tab" aria-selected="false" data-tab="q-m2t">Motion → Text</button>
-        <button role="tab" aria-selected="false" data-tab="q-klg">Effect of KLG</button>
-        <button role="tab" aria-selected="false" data-tab="q-motionx">Zero-shot: Motion-X</button>
-        <button role="tab" aria-selected="false" data-tab="q-permo">Zero-shot: Emotion</button>
-      </div>
-
-      <div class="tab-panel is-active" id="q-t2m" role="tabpanel">
-        <figure class="fig">
-          <a class="plate plate-link" href="static/images/fig/HumanML3D_visualization.jpg" target="_blank" rel="noopener">
-            <img src="static/images/fig/HumanML3D_visualization.jpg" loading="lazy" alt="Text-to-motion retrieval examples on HumanML3D, showing the top-4 retrieved motions per text query.">
-          </a>
-          <span class="zoom-hint">Tap to enlarge</span>
-          <figcaption><b>Text-to-motion retrieval on HumanML3D (top-4).</b> The ground-truth motion (green) is ranked first for every query.
-            The orange "mirror twin" is the left–right mirrored version of the same motion.</figcaption>
-        </figure>
-      </div>
-      <div class="tab-panel" id="q-m2t" role="tabpanel">
-        <figure class="fig">
-          <a class="plate plate-link" href="static/images/fig/HumanML3D_visualization_m2t.jpg" target="_blank" rel="noopener">
-            <img src="static/images/fig/HumanML3D_visualization_m2t.jpg" loading="lazy" alt="Motion-to-text retrieval examples on HumanML3D, showing the top-4 retrieved texts per motion query.">
-          </a>
-          <span class="zoom-hint">Tap to enlarge</span>
-          <figcaption><b>Motion-to-text retrieval on HumanML3D (top-4).</b> The ground-truth caption (green bar) is retrieved first, and lower-ranked
-            texts remain semantically related.</figcaption>
-        </figure>
-      </div>
-      <div class="tab-panel" id="q-klg" role="tabpanel">
-        <figure class="fig">
-          <a class="plate plate-link" href="static/images/fig/HumanML3D_KLG.jpg" target="_blank" rel="noopener">
-            <img src="static/images/fig/HumanML3D_KLG.jpg" loading="lazy" alt="Text-to-motion retrieval with and without KLG for queries about the right leg and backward steps.">
-          </a>
-          <span class="zoom-hint">Tap to enlarge</span>
-          <figcaption><b>Effect of KLG.</b> Without KLG, "kick right leg step back" retrieves the mirrored left-leg motion first (GT rank 3), and
-            "a person takes 3 steps backwards" places the ground truth at rank 30. With KLG, the ground truth rises to ranks 1 and 3.</figcaption>
-        </figure>
-      </div>
-      <div class="tab-panel" id="q-motionx" role="tabpanel">
-        <figure class="fig">
-          <a class="plate plate-link" href="static/images/fig/Motion-X_visualization_ver2.jpg" target="_blank" rel="noopener">
-            <img src="static/images/fig/Motion-X_visualization_ver2.jpg" loading="lazy" alt="Zero-shot text-to-motion retrieval on Motion-X comparing VMLA and SGAR.">
-          </a>
-          <span class="zoom-hint">Tap to enlarge</span>
-          <figcaption><b>Zero-shot text-to-motion retrieval on Motion-X.</b> With long, detailed descriptions, VMLA ranks the ground truth first
-            for both queries, while the supervised SGAR ranks it 28th and 8th.</figcaption>
-        </figure>
-      </div>
-      <div class="tab-panel" id="q-permo" role="tabpanel">
-        <figure class="fig">
-          <a class="plate plate-link" href="static/images/fig/PerMo_visualization.jpg" target="_blank" rel="noopener">
-            <img src="static/images/fig/PerMo_visualization.jpg" loading="lazy" alt="Zero-shot emotion classification on PerMo-Emotion comparing the class probabilities of VMLA and SGAR.">
-          </a>
-          <span class="zoom-hint">Tap to enlarge</span>
-          <figcaption><b>Zero-shot emotion classification on PerMo-Emotion.</b> VMLA predicts the correct emotion for all three motions,
-            while SGAR predicts "Strained" or "Surprising".</figcaption>
-        </figure>
+      <div class="explorer reveal" id="explorer">
+        <noscript><p class="ex-note">Enable JavaScript to browse the qualitative results.</p></noscript>
       </div>
     </div>
   </div>
