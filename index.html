@@ -3,474 +3,513 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  
+
   <!-- Primary Meta Tags -->
-  <!-- TODO: Replace with your paper title and author names -->
-  <meta name="title" content="PAPER_TITLE - AUTHOR_NAMES">
-  <!-- TODO: Write a compelling 150-160 character description of your research -->
-  <meta name="description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Add 5-10 relevant keywords for your research area -->
-  <meta name="keywords" content="KEYWORD1, KEYWORD2, KEYWORD3, machine learning, computer vision, AI">
-  <!-- TODO: List all authors -->
-  <meta name="author" content="FIRST_AUTHOR_NAME, SECOND_AUTHOR_NAME">
+  <meta name="title" content="Motion-Language Alignment Without Paired Motion-Text Supervision">
+  <meta name="description" content="VMLA learns motion–language embeddings without paired motion–text annotations by transferring knowledge from a frozen video–language model via motion–video pairs.">
+  <meta name="keywords" content="motion-language embedding, human motion, text-to-motion retrieval, motion-to-text retrieval, video-language model, knowledge transfer, zero-shot, VMLA, KLG">
+  <meta name="author" content="Kaname Yokoyama, Norimichi Ukita">
   <meta name="robots" content="index, follow">
   <meta name="language" content="English">
-  
-  <!-- Open Graph / Facebook -->
+
+  <!-- Open Graph -->
+  <!-- NOTE: og:url / og:image assume the page is served at https://irajisamurai.github.io/vmla/ -->
   <meta property="og:type" content="article">
-  <!-- TODO: Replace with your institution or lab name -->
-  <meta property="og:site_name" content="INSTITUTION_OR_LAB_NAME">
-  <!-- TODO: Same as paper title above -->
-  <meta property="og:title" content="PAPER_TITLE">
-  <!-- TODO: Same as description above -->
-  <meta property="og:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Replace with your actual website URL -->
-  <meta property="og:url" content="https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE">
-  <!-- TODO: Create a 1200x630px preview image and update path -->
-  <meta property="og:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
+  <meta property="og:site_name" content="Toyota Technological Institute">
+  <meta property="og:title" content="Motion-Language Alignment Without Paired Motion-Text Supervision">
+  <meta property="og:description" content="VMLA learns motion–language embeddings without paired motion–text annotations by transferring knowledge from a frozen video–language model via motion–video pairs.">
+  <meta property="og:url" content="https://irajisamurai.github.io/vmla/">
+  <meta property="og:image" content="https://irajisamurai.github.io/vmla/static/images/social_preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="PAPER_TITLE - Research Preview">
-  <meta property="article:published_time" content="2024-01-01T00:00:00.000Z">
-  <meta property="article:author" content="FIRST_AUTHOR_NAME">
+  <meta property="og:image:alt" content="VMLA: conventional direct motion–text alignment vs. our indirect alignment through a frozen video–language model">
+  <meta property="article:published_time" content="2026-12-04T00:00:00.000Z">
+  <meta property="article:author" content="Kaname Yokoyama">
   <meta property="article:section" content="Research">
-  <meta property="article:tag" content="KEYWORD1">
-  <meta property="article:tag" content="KEYWORD2">
+  <meta property="article:tag" content="human motion">
+  <meta property="article:tag" content="motion-language embedding">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <!-- TODO: Replace with your lab/institution Twitter handle -->
-  <meta name="twitter:site" content="@YOUR_TWITTER_HANDLE">
-  <!-- TODO: Replace with first author's Twitter handle -->
-  <meta name="twitter:creator" content="@AUTHOR_TWITTER_HANDLE">
-  <!-- TODO: Same as paper title above -->
-  <meta name="twitter:title" content="PAPER_TITLE">
-  <!-- TODO: Same as description above -->
-  <meta name="twitter:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Same as social preview image above -->
-  <meta name="twitter:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
-  <meta name="twitter:image:alt" content="PAPER_TITLE - Research Preview">
+  <meta name="twitter:title" content="Motion-Language Alignment Without Paired Motion-Text Supervision">
+  <meta name="twitter:description" content="VMLA learns motion–language embeddings without paired motion–text annotations by transferring knowledge from a frozen video–language model via motion–video pairs.">
+  <meta name="twitter:image" content="https://irajisamurai.github.io/vmla/static/images/social_preview.png">
+  <meta name="twitter:image:alt" content="VMLA overview">
 
-  <!-- Academic/Research Specific -->
-  <meta name="citation_title" content="PAPER_TITLE">
-  <meta name="citation_author" content="FIRST_AUTHOR_LAST, FIRST_AUTHOR_FIRST">
-  <meta name="citation_author" content="SECOND_AUTHOR_LAST, SECOND_AUTHOR_FIRST">
-  <meta name="citation_publication_date" content="2024">
-  <meta name="citation_conference_title" content="CONFERENCE_NAME">
-  <meta name="citation_pdf_url" content="https://YOUR_DOMAIN.com/static/pdfs/paper.pdf">
-  
-  <!-- Additional SEO -->
+  <!-- Academic (Google Scholar) -->
+  <meta name="citation_title" content="Motion-Language Alignment Without Paired Motion-Text Supervision">
+  <meta name="citation_author" content="Yokoyama, Kaname">
+  <meta name="citation_author" content="Ukita, Norimichi">
+  <meta name="citation_publication_date" content="2026/12/04">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2612.06960">
+
   <meta name="theme-color" content="#2563eb">
-  <meta name="msapplication-TileColor" content="#2563eb">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  
-  <!-- Preconnect for performance -->
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://ajax.googleapis.com">
-  <link rel="preconnect" href="https://documentcloud.adobe.com">
   <link rel="preconnect" href="https://cdn.jsdelivr.net">
 
+  <title>Motion-Language Alignment Without Paired Motion-Text Supervision</title>
 
-  <!-- TODO: Replace with your paper title and authors -->
-  <title>PAPER_TITLE - AUTHOR_NAMES | Academic Research</title>
-  
-  <!-- Favicon and App Icons -->
-  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
-  <link rel="apple-touch-icon" href="static/images/favicon.ico">
-  
-  <!-- Critical CSS - Load synchronously -->
+  <link rel="icon" type="image/svg+xml" href="static/images/favicon.svg">
+
   <link rel="stylesheet" href="static/css/bulma.min.css">
   <link rel="stylesheet" href="static/css/index.css">
-  
-  <!-- Non-critical CSS - Load asynchronously -->
-  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  
-  <!-- Fallback for browsers that don't support preload -->
   <noscript>
-    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
     <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   </noscript>
-  
-  <!-- Fonts - Optimized loading -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  
-  <!-- Defer non-critical JavaScript -->
-  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script defer src="static/js/bulma-carousel.min.js"></script>
-  <script defer src="static/js/bulma-slider.min.js"></script>
   <script defer src="static/js/index.js"></script>
-  
-  <!-- Structured Data for Academic Papers -->
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ScholarlyArticle",
-    "headline": "PAPER_TITLE",
-    "description": "BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS",
+    "headline": "Motion-Language Alignment Without Paired Motion-Text Supervision",
+    "description": "VMLA learns motion–language embeddings without paired motion–text annotations by transferring knowledge from a frozen video–language model via motion–video pairs.",
     "author": [
-      {
-        "@type": "Person",
-        "name": "FIRST_AUTHOR_NAME",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "INSTITUTION_NAME"
-        }
-      },
-      {
-        "@type": "Person",
-        "name": "SECOND_AUTHOR_NAME",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "INSTITUTION_NAME"
-        }
-      }
+      {"@type": "Person", "name": "Kaname Yokoyama", "affiliation": {"@type": "Organization", "name": "Toyota Technological Institute"}},
+      {"@type": "Person", "name": "Norimichi Ukita", "affiliation": {"@type": "Organization", "name": "Toyota Technological Institute"}}
     ],
-    "datePublished": "2024-01-01",
-    "publisher": {
-      "@type": "Organization",
-      "name": "CONFERENCE_OR_JOURNAL_NAME"
-    },
-    "url": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE",
-    "image": "https://YOUR_DOMAIN.com/static/images/social_preview.png",
-    "keywords": ["KEYWORD1", "KEYWORD2", "KEYWORD3", "machine learning", "computer vision"],
-    "abstract": "FULL_ABSTRACT_TEXT_HERE",
-    "citation": "BIBTEX_CITATION_HERE",
-    "isAccessibleForFree": true,
-    "license": "https://creativecommons.org/licenses/by/4.0/",
-    "mainEntity": {
-      "@type": "WebPage",
-      "@id": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE"
-    },
-    "about": [
-      {
-        "@type": "Thing",
-        "name": "RESEARCH_AREA_1"
-      },
-      {
-        "@type": "Thing", 
-        "name": "RESEARCH_AREA_2"
-      }
-    ]
-  }
-  </script>
-  
-  <!-- Website/Organization Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "INSTITUTION_OR_LAB_NAME",
-    "url": "https://YOUR_INSTITUTION_WEBSITE.com",
-    "logo": "https://YOUR_DOMAIN.com/static/images/favicon.ico",
-    "sameAs": [
-      "https://twitter.com/YOUR_TWITTER_HANDLE",
-      "https://github.com/YOUR_GITHUB_USERNAME"
-    ]
+    "datePublished": "2026-12-04",
+    "url": "https://irajisamurai.github.io/vmla/",
+    "image": "https://irajisamurai.github.io/vmla/static/images/social_preview.png",
+    "sameAs": ["https://arxiv.org/abs/2612.06960"],
+    "keywords": ["motion-language embedding", "human motion", "motion-text retrieval", "video-language model", "zero-shot"],
+    "isAccessibleForFree": true
   }
   </script>
 </head>
 <body>
 
-
-  <!-- Scroll to Top Button -->
   <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
     <i class="fas fa-chevron-up"></i>
   </button>
 
-  <!-- More Works Dropdown -->
-  <div class="more-works-container">
-    <button class="more-works-btn" onclick="toggleMoreWorks()" title="View More Works from Our Lab">
-      <i class="fas fa-flask"></i>
-      More Works
-      <i class="fas fa-chevron-down dropdown-arrow"></i>
-    </button>
-    <div class="more-works-dropdown" id="moreWorksDropdown">
-      <div class="dropdown-header">
-        <h4>More Works from Our Lab</h4>
-        <button class="close-btn" onclick="toggleMoreWorks()">
-          <i class="fas fa-times"></i>
-        </button>
-      </div>
-      <div class="works-list">
-        <!-- TODO: Replace with your lab's related works -->
-        <a href="https://arxiv.org/abs/PAPER_ID_1" class="work-item" target="_blank">
-          <div class="work-info">
-            <!-- TODO: Replace with actual paper title -->
-            <h5>Paper Title 1</h5>
-            <!-- TODO: Replace with brief description -->
-            <p>Brief description of the work and its main contribution.</p>
-            <!-- TODO: Replace with venue and year -->
-            <span class="work-venue">Conference/Journal 2024</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-        <!-- TODO: Add more related works or remove extra items -->
-        <a href="https://arxiv.org/abs/PAPER_ID_2" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 2</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-        <a href="https://arxiv.org/abs/PAPER_ID_3" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 3</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-      </div>
-    </div>
-  </div>
-
   <main id="main-content">
+
+  <!-- ===================== Title ===================== -->
   <section class="hero">
     <div class="hero-body">
       <div class="container is-max-desktop">
         <div class="columns is-centered">
           <div class="column has-text-centered">
-            <!-- TODO: Replace with your paper title -->
-            <h1 class="title is-1 publication-title">Academic Project Page</h1>
+            <h1 class="title is-1 publication-title">Motion-Language Alignment Without Paired Motion-Text Supervision</h1>
+
             <div class="is-size-5 publication-authors">
-              <!-- TODO: Replace with your paper authors and their personal links -->
-              <span class="author-block">
-                <a href="FIRST AUTHOR PERSONAL LINK" target="_blank">First Author</a><sup>*</sup>,</span>
-                <span class="author-block">
-                  <a href="SECOND AUTHOR PERSONAL LINK" target="_blank">Second Author</a><sup>*</sup>,</span>
-                  <span class="author-block">
-                    <a href="THIRD AUTHOR PERSONAL LINK" target="_blank">Third Author</a>
-                  </span>
-                  </div>
+              <span class="author-block">Kaname Yokoyama,</span>
+              <span class="author-block">Norimichi Ukita</span>
+            </div>
+            <div class="is-size-5 publication-authors">
+              <span class="author-block">Toyota Technological Institute, Nagoya, Japan</span>
+            </div>
 
-                  <div class="is-size-5 publication-authors">
-                    <!-- TODO: Replace with your institution and conference/journal info -->
-                    <span class="author-block">Institution Name<br>Conference name and year</span>
-                    <!-- TODO: Remove this line if no equal contribution -->
-                    <span class="eql-cntrb"><small><br><sup>*</sup>Indicates Equal Contribution</small></span>
-                  </div>
-
-                  <div class="column has-text-centered">
-                    <div class="publication-links">
-                         <!-- TODO: Update with your arXiv paper ID -->
-                      <span class="link-block">
-                        <a href="https://arxiv.org/pdf/<ARXIV PAPER ID>.pdf" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                          <i class="fas fa-file-pdf"></i>
-                        </span>
-                        <span>Paper</span>
-                      </a>
-                    </span>
-
-                    <!-- TODO: Add your supplementary material PDF or remove this section -->
-                    <span class="link-block">
-                      <a href="static/pdfs/supplementary_material.pdf" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-file-pdf"></i>
-                      </span>
-                      <span>Supplementary</span>
-                    </a>
-                  </span>
-
-                  <!-- TODO: Replace with your GitHub repository URL -->
-                  <span class="link-block">
-                    <a href="https://github.com/YOUR REPO HERE" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
-                    <span>Code</span>
+            <div class="column has-text-centered">
+              <div class="publication-links">
+                <span class="link-block">
+                  <a href="https://arxiv.org/pdf/2612.06960" target="_blank" rel="noopener"
+                     class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                    <span>Paper</span>
                   </a>
                 </span>
-
-                <!-- TODO: Update with your arXiv paper ID -->
                 <span class="link-block">
-                  <a href="https://arxiv.org/abs/<ARXIV PAPER ID>" target="_blank"
-                  class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                    <i class="ai ai-arxiv"></i>
-                  </span>
-                  <span>arXiv</span>
-                </a>
-              </span>
+                  <a href="https://arxiv.org/abs/2612.06960" target="_blank" rel="noopener"
+                     class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="ai ai-arxiv"></i></span>
+                    <span>arXiv</span>
+                  </a>
+                </span>
+                <!-- TODO: replace with the repository URL once the code is released -->
+                <span class="link-block">
+                  <a class="external-link button is-normal is-rounded is-dark" disabled title="Code and pretrained models will be released">
+                    <span class="icon"><i class="fab fa-github"></i></span>
+                    <span>Code (coming soon)</span>
+                  </a>
+                </span>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-
-<!-- Teaser video-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
-    <div class="hero-body">
-      <!-- TODO: Replace with your teaser video -->
-      <video poster="" id="tree" autoplay controls muted loop height="100%" preload="metadata">
-        <!-- TODO: Add your video file path here -->
-        <source src="static/videos/banner_video.mp4" type="video/mp4">
-      </video>
-      <!-- TODO: Replace with your video description -->
-      <h2 class="subtitle has-text-centered">
-        Aliquam vitae elit ullamcorper tellus egestas pellentesque. Ut lacus tellus, maximus vel lectus at, placerat pretium mi. Maecenas dignissim tincidunt vestibulum. Sed consequat hendrerit nisl ut maximus. 
-      </h2>
-    </div>
-  </div>
-</section>
-<!-- End teaser video -->
-
-<!-- Paper abstract -->
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Abstract</h2>
-        <div class="content has-text-justified">
-          <!-- TODO: Replace with your paper abstract -->
-          <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ullamcorper tellus sed ante aliquam tempus. Etiam porttitor urna feugiat nibh elementum, et tempor dolor mattis. Donec accumsan enim augue, a vulputate nisi sodales sit amet. Proin bibendum ex eget mauris cursus euismod nec et nibh. Maecenas ac gravida ante, nec cursus dui. Vivamus purus nibh, placerat ac purus eget, sagittis vestibulum metus. Sed vestibulum bibendum lectus gravida commodo. Pellentesque auctor leo vitae sagittis suscipit.
-          </p>
-        </div>
+  <!-- ===================== Teaser ===================== -->
+  <section class="hero teaser">
+    <div class="container is-max-desktop">
+      <div class="hero-body">
+        <figure class="vmla-figure">
+          <a href="static/images/fig/figure_1_abstract_ver4.png" target="_blank" rel="noopener" class="vmla-zoom"><img src="static/images/fig/figure_1_abstract_ver4.png"
+               alt="(a) Conventional methods directly align motion and text using costly motion–text pairs. (b) VMLA aligns a motion encoder to a frozen video–language model using only motion–video pairs, so motion is aligned to text indirectly."></a>
+        </figure>
+        <p class="vmla-tldr">
+          <strong>TL;DR</strong> We learn motion–language embeddings <mark class="vmla-hl">without a single motion–text pair</mark>,
+          by aligning motion to a frozen video–language model through automatically built motion–video pairs.
+        </p>
       </div>
     </div>
-  </div>
-</section>
-<!-- End paper abstract -->
+  </section>
 
-
-<!-- Image carousel -->
-<section class="hero is-small">
-  <div class="hero-body">
-    <div class="container">
-      <div id="results-carousel" class="carousel results-carousel">
-       <div class="item">
-        <!-- TODO: Replace with your research result images -->
-        <img src="static/images/carousel1.jpg" alt="First research result visualization" loading="lazy"/>
-        <!-- TODO: Replace with description of this result -->
-        <h2 class="subtitle has-text-centered">
-          First image description.
-        </h2>
-      </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel2.jpg" alt="Second research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-          Second image description.
-        </h2>
-      </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel3.jpg" alt="Third research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-         Third image description.
-       </h2>
-     </div>
-     <div class="item">
-      <!-- Your image here -->
-      <img src="static/images/carousel4.jpg" alt="Fourth research result visualization" loading="lazy"/>
-      <h2 class="subtitle has-text-centered">
-        Fourth image description.
-      </h2>
-    </div>
-  </div>
-</div>
-</div>
-</section>
-<!-- End image carousel -->
-
-
-
-
-<!-- Youtube video -->
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- Paper video. -->
-      <h2 class="title is-3">Video Presentation</h2>
+  <!-- ===================== Abstract ===================== -->
+  <section class="section hero is-light">
+    <div class="container is-max-desktop">
       <div class="columns is-centered has-text-centered">
         <div class="column is-four-fifths">
-          
-          <div class="publication-video">
-            <!-- TODO: Replace with your YouTube video ID -->
-            <iframe src="https://www.youtube.com/embed/JkaxUblCGz0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+          <p class="vmla-eyebrow">Overview</p>
+          <h2 class="title is-3">Abstract</h2>
+          <div class="content has-text-justified">
+            <p>
+              Learning motion–language embeddings typically requires costly paired annotations that limit scalability and generalization.
+              We propose a method that transfers knowledge from a frozen video–language model through automatically constructed motion–video pairs,
+              without paired motion–text annotations. Our Kinematic-to-Language Grounding (KLG) complements this transfer with supervision derived
+              from skeletal kinematics. KLG aligns fundamental motion components with language-defined semantic axes and improves the grounding of
+              body-related spatial attributes beyond video-mediated transfer alone. A unified skeletal representation enables joint training on
+              heterogeneous 2D and 3D motion datasets. <mark class="vmla-hl">Without motion–text annotations, our method outperforms supervised models</mark> across three
+              zero-shot retrieval and emotion classification benchmarks. Our method fine-tuned with only 5% of HumanML3D motion–text pairs further
+              surpasses several fully supervised models on selected in-domain retrieval metrics.
+            </p>
           </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
-<!-- End youtube video -->
+  </section>
 
-
-<!-- Video carousel -->
-<section class="hero is-small">
-  <div class="hero-body">
-    <div class="container">
-      <h2 class="title is-3">Another Carousel</h2>
-      <div id="results-carousel" class="carousel results-carousel">
-        <div class="item item-video1">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video1" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-video2">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video2" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel2.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-video3">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video3" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel3.mp4" type="video/mp4">
-          </video>
-        </div>
+  <!-- ===================== Why ===================== -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Why Learn Without Motion–Text Pairs?</h2>
+      <div class="content has-text-justified">
+        <p>
+          Paired motion–text data are costly to collect, a few captions per motion cannot capture the many-to-many correspondence
+          between motion and language, and caption styles differ across datasets. VMLA replaces them with motion–video pairs,
+          which are built automatically by rendering motions or estimating motions from videos.
+        </p>
       </div>
-    </div>
-  </div>
-</section>
-<!-- End video carousel -->
-
-
-
-
-
-
-<!-- Paper poster -->
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <h2 class="title">Poster</h2>
-
-      <!-- TODO: Replace with your poster PDF -->
-      <iframe  src="static/pdfs/sample.pdf" width="100%" height="550">
-          </iframe>
-        
+      <div class="vmla-highlights">
+        <div class="vmla-stat">
+          <div class="vmla-stat-value">0</div>
+          <div class="vmla-stat-title">No annotation cost</div>
+          <div class="vmla-stat-label">No captions are written or generated for training.</div>
+        </div>
+        <div class="vmla-stat">
+          <div class="vmla-stat-value">2D + 3D</div>
+          <div class="vmla-stat-title">Scalable data</div>
+          <div class="vmla-stat-label">Heterogeneous datasets combine freely, and <mark class="vmla-hl">performance keeps improving as datasets are added</mark>.</div>
+        </div>
+        <div class="vmla-stat">
+          <div class="vmla-stat-value">+8.20</div>
+          <div class="vmla-stat-title">Zero-shot generalization</div>
+          <div class="vmla-stat-label">T2M R@1 over the best supervised baseline on unseen Motion-X.</div>
+        </div>
+        <div class="vmla-stat">
+          <div class="vmla-stat-value">5%</div>
+          <div class="vmla-stat-title">Label-efficient</div>
+          <div class="vmla-stat-label">of HumanML3D pairs for fine-tuning surpasses several fully supervised models in R@5.</div>
+        </div>
       </div>
     </div>
   </section>
-<!--End paper poster -->
 
+  <!-- ===================== Preliminary observation ===================== -->
+  <section class="section vmla-group-start">
+    <div class="container is-max-desktop">
+      <p class="vmla-eyebrow">Approach</p>
+      <h2 class="title is-3 has-text-centered vmla-with-sub">Preliminary Observation</h2>
+      <p class="vmla-subtitle">The motion student surpasses its video teacher, without ever seeing a caption.</p>
+      <div class="columns vmla-prelim">
+        <div class="column is-6">
+          <div class="content has-text-justified">
+            <p>
+              How can a motion encoder learn language without captions? We start from the simplest form of the idea.
+              We train a bare motion encoder, Ours (Base), on HumanML3D with a single objective: match the frozen teacher's embedding
+              of the video rendered from each motion. The student never sees a caption. Its only target is the teacher's video embedding,
+              so we expected it to be, at best, as good as its teacher.
+            </p>
+            <p>
+              Instead, <mark class="vmla-hl">the motion student outperforms its video teacher in both retrieval directions</mark>.
+              The gap is largest in Motion&nbsp;→&nbsp;Text, where R@1 jumps from 25.07% to 44.96%.
+            </p>
+            <p>
+              The student also rearranges the embedding geometry. The teacher's video embeddings are crowded around a common direction,
+              while the student's spread out. Crowded embeddings create <em>hubs</em>, a few gallery items that appear among the nearest neighbors
+              of many queries, and the student greatly reduces this hubness. Simply centering the teacher's video embeddings lifts its
+              Video&nbsp;→&nbsp;Text R@1 from 25.07% to 39.58%. Although this does not establish causality, it suggests that transferring knowledge
+              from a video–language model involves more than imitating the teacher.
+            </p>
+          </div>
+        </div>
+        <div class="column is-6">
+          <p class="vmla-table-caption">Retrieval on the HumanML3D test set (teacher: WeMM).</p>
+          <div class="table-container">
+            <table class="table is-fullwidth vmla-table vmla-compact">
+              <thead>
+                <tr>
+                  <th rowspan="2"></th>
+                  <th colspan="3" class="has-text-centered">Text → Video/Motion</th>
+                  <th colspan="3" class="has-text-centered">Video/Motion → Text</th>
+                </tr>
+                <tr><th>R@1↑</th><th>R@5↑</th><th>MedR↓</th><th>R@1↑</th><th>R@5↑</th><th>MedR↓</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Teacher (video)</td><td>43.34</td><td>79.54</td><td>2.00</td><td>25.07</td><td>57.50</td><td>4.20</td></tr>
+                <tr class="vmla-ours"><td>Student (motion)</td><td class="vmla-best">46.03</td><td class="vmla-best">82.96</td><td class="vmla-best">1.77</td><td class="vmla-best">44.96</td><td class="vmla-best">80.54</td><td class="vmla-best">1.84</td></tr>
+              </tbody>
+            </table>
+          </div>
 
+          <p class="vmla-table-caption">Embedding geometry and hubness (lower = less concentrated / fewer hubs).</p>
+          <div class="table-container"><table class="table is-fullwidth vmla-table vmla-compact">
+            <thead><tr><th></th><th>Teacher (video)</th><th>Student (motion)</th></tr></thead>
+            <tbody>
+              <tr><td>Norm of mean embedding</td><td>0.877</td><td>0.063</td></tr>
+              <tr><td>Mean inter-sample cosine</td><td>0.767</td><td>0.003</td></tr>
+              <tr><td>Skewness of top-10 occurrence</td><td>9.53</td><td>3.27</td></tr>
+              <tr><td>Max top-10 occurrence</td><td>865</td><td>174</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<!--BibTex citation -->
+  <!-- ===================== Method ===================== -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Method</h2>
+      <div class="content has-text-justified">
+        <p>
+          <strong>Video-mediated Motion–Language Alignment (VMLA)</strong> builds on this video-mediated transfer.
+          A motion encoder is trained to match the embeddings of a frozen Video–Language Embedding Model (VLEM), using motion–video pairs
+          built by rendering motions or estimating motions from videos. Because the VLEM's video and text encoders are already aligned,
+          matching motion to video also aligns motion to text.
+        </p>
+        <p>
+          On top of this, VMLA addresses two issues that plain transfer leaves open. First, hubness: a <em>Frozen-Teacher Bank</em> during
+          training and <em>CSLS</em> at inference reduce it further. Second, body-related spatial attributes such as body-part laterality
+          ("left arm") and motion direction are not reliably grounded in language by video alone, and left/right zero-shot classification
+          stays near chance level. <em>Kinematic-to-Language Grounding (KLG)</em> adds an explicit grounding signal derived from skeletal kinematics.
+        </p>
+      </div>
+
+      <figure class="vmla-figure">
+        <a href="static/images/fig/figure_2_proposed_method_ver8.png" target="_blank" rel="noopener" class="vmla-zoom"><img src="static/images/fig/figure_2_proposed_method_ver8.png" loading="lazy"
+             alt="Overview of the proposed method: (a) unified skeleton and motion encoder, (b) video-mediated alignment with a Frozen-Teacher Bank, (c) Kinematic-to-Language Grounding, (d) inference with CSLS."></a>
+        <span class="vmla-zoom-hint">Tap to enlarge</span>
+        <figcaption>Overview of VMLA.</figcaption>
+      </figure>
+
+      <div class="columns is-multiline vmla-cards">
+        <div class="column is-half">
+          <div class="vmla-card">
+            <h3>(a) Unified skeleton &amp; motion encoder</h3>
+            <p>3D mocap, 3D motion estimated from video, and 2D keypoints (with detection confidence) are all converted to 17 COCO joints plus a
+               root-trajectory token. A frozen pose encoder, pretrained with masked 2D/3D reconstruction and 2D-to-3D lifting, feeds a temporal
+               Transformer and a projection head.</p>
+          </div>
+        </div>
+        <div class="column is-half">
+          <div class="vmla-card">
+            <h3>(b) Video-mediated alignment</h3>
+            <p>Motion embeddings are aligned with frozen VLEM video embeddings by a bidirectional InfoNCE loss. Since the teacher is frozen, its video
+               embeddings are precomputed into a <em>Frozen-Teacher Bank</em> that supplies 16,384 extra same-dataset negatives without
+               re-encoding videos.</p>
+          </div>
+        </div>
+        <div class="column is-half">
+          <div class="vmla-card">
+            <h3>(c) Kinematic-to-Language Grounding</h3>
+            <p>Skeletal kinematics are transcribed into weights for 30 template phrases (e.g., "A person moves the left hand up") that form
+               15 left/right or forward/backward contrast pairs. The resulting soft targets supervise motion embeddings along semantic axes defined
+               by phrase-embedding differences in the frozen text space, covering turning, arm and leg laterality, and whole-body translation.</p>
+          </div>
+        </div>
+        <div class="column is-half">
+          <div class="vmla-card">
+            <h3>(d) Hubness correction with CSLS</h3>
+            <p>At inference, Cross-domain Similarity Local Scaling down-weights "hub" texts that are close to many training motions.
+               It reduces hubness in motion-to-text retrieval without annotations, retraining, or changes to the embeddings.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Quantitative results ===================== -->
+  <section class="section hero is-light vmla-group-start">
+    <div class="container is-max-desktop">
+      <p class="vmla-eyebrow">Experiments</p>
+      <h2 class="title is-3 has-text-centered">Results</h2>
+
+      <h3 class="title is-4">Zero-shot retrieval</h3>
+      <p class="vmla-note">
+        All baselines are fully supervised with motion–text pairs; VMLA uses none. The test dataset is entirely excluded from training.
+        H, M, N, and S denote HumanML3D, Motion-X, NTU RGB+D 120, and SnapMoGen. <span class="vmla-best">Best</span> results are highlighted.
+      </p>
+      <div class="table-container">
+        <table class="table is-fullwidth is-hoverable vmla-table">
+          <thead>
+            <tr>
+              <th rowspan="2">Train data</th><th rowspan="2">Method</th><th rowspan="2">M–T pairs</th>
+              <th colspan="3" class="has-text-centered">Text → Motion</th>
+              <th colspan="3" class="has-text-centered">Motion → Text</th>
+            </tr>
+            <tr>
+              <th>R@1↑</th><th>R@5↑</th><th>MedR↓</th><th>R@1↑</th><th>R@5↑</th><th>MedR↓</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="vmla-group"><td colspan="9">Test data: Motion-X</td></tr>
+            <tr><td>H</td><td>Guo et al.</td><td>✓</td><td>15.08</td><td>46.25</td><td>6.53</td><td>13.28</td><td>42.11</td><td>6.90</td></tr>
+            <tr><td>H</td><td>TMR</td><td>✓</td><td>17.58</td><td>48.59</td><td>6.45</td><td>17.89</td><td>46.64</td><td>6.59</td></tr>
+            <tr><td>H</td><td>MoPatches</td><td>✓</td><td>22.50</td><td>51.56</td><td>5.36</td><td>23.28</td><td>56.64</td><td>4.48</td></tr>
+            <tr><td>H</td><td>SGAR</td><td>✓</td><td>22.34</td><td>56.41</td><td>4.63</td><td>25.16</td><td>58.05</td><td>4.22</td></tr>
+            <tr class="vmla-ours"><td>H</td><td>Ours</td><td>✗</td><td>30.70</td><td>61.72</td><td>3.69</td><td>27.81</td><td>62.66</td><td>3.66</td></tr>
+            <tr class="vmla-ours"><td>H+N+S</td><td>Ours</td><td>✗</td><td class="vmla-best">34.22</td><td class="vmla-best">66.48</td><td class="vmla-best">2.98</td><td class="vmla-best">32.89</td><td class="vmla-best">66.88</td><td class="vmla-best">3.19</td></tr>
+
+            <tr class="vmla-group"><td colspan="9">Test data: SnapMoGen</td></tr>
+            <tr><td>H</td><td>Guo et al.</td><td>✓</td><td>15.73</td><td>45.20</td><td>6.60</td><td>14.76</td><td>42.99</td><td>6.97</td></tr>
+            <tr><td>H</td><td>TMR</td><td>✓</td><td>28.77</td><td>64.16</td><td>3.43</td><td>25.33</td><td>61.15</td><td>3.90</td></tr>
+            <tr><td>H</td><td>MoPatches</td><td>✓</td><td>42.07</td><td>78.74</td><td>1.97</td><td>44.01</td><td>80.63</td><td>1.85</td></tr>
+            <tr><td>H</td><td>SGAR</td><td>✓</td><td>41.06</td><td>78.94</td><td>2.06</td><td>40.01</td><td>77.58</td><td>2.12</td></tr>
+            <tr class="vmla-ours"><td>H</td><td>Ours</td><td>✗</td><td>48.38</td><td>85.92</td><td>1.61</td><td>49.74</td><td>87.11</td><td>1.52</td></tr>
+            <tr class="vmla-ours"><td>H+M+N</td><td>Ours</td><td>✗</td><td class="vmla-best">52.89</td><td class="vmla-best">89.02</td><td class="vmla-best">1.39</td><td class="vmla-best">54.22</td><td class="vmla-best">89.02</td><td class="vmla-best">1.34</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="columns vmla-results-row">
+        <div class="column is-5">
+          <h3 class="title is-4">Zero-shot emotion classification</h3>
+          <p class="vmla-note">Six-class accuracy on PerMo-Emotion.</p>
+          <div class="table-container"><table class="table is-fullwidth is-hoverable vmla-table">
+            <thead><tr><th>Train data</th><th>Method</th><th>Acc. (%)</th></tr></thead>
+            <tbody>
+              <tr><td>H</td><td>Guo et al.</td><td>10.0</td></tr>
+              <tr><td>H</td><td>TMR</td><td>28.9</td></tr>
+              <tr><td>H</td><td>MoPatches</td><td>31.8</td></tr>
+              <tr><td>H</td><td>SGAR</td><td>30.1</td></tr>
+              <tr class="vmla-ours"><td>H</td><td>Ours</td><td>35.3</td></tr>
+              <tr class="vmla-ours"><td>H+M+N+S</td><td>Ours</td><td class="vmla-best">38.9</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+        <div class="column is-7">
+          <h3 class="title is-4">Scaling with more motion data</h3>
+          <p class="vmla-note">Because no captions are required, adding heterogeneous 2D/3D datasets steadily improves R@1.</p>
+          <figure class="vmla-figure vmla-figure-plain">
+            <a href="static/images/fig/figure_3_scaling_ver4.png" target="_blank" rel="noopener" class="vmla-zoom"><img src="static/images/fig/figure_3_scaling_ver4.png" loading="lazy"
+                 alt="R@1 increases as datasets are added: (a) in-domain retrieval on HumanML3D, (b) zero-shot retrieval on SnapMoGen."></a>
+          </figure>
+        </div>
+      </div>
+
+      <details class="vmla-details">
+        <summary>In-domain retrieval on HumanML3D</summary>
+        <p class="vmla-note">
+          All baselines are fully supervised on HumanML3D. VMLA still lags behind the strongest supervised method,
+          but fine-tuning with only 5% of the motion–text pairs brings it close to SGAR in R@5 and MedR.
+        </p>
+        <div class="table-container">
+          <table class="table is-fullwidth is-hoverable vmla-table">
+            <thead>
+              <tr>
+                <th rowspan="2">Train data</th><th rowspan="2">Method</th>
+                <th colspan="3" class="has-text-centered">Text → Motion</th>
+                <th colspan="3" class="has-text-centered">Motion → Text</th>
+              </tr>
+              <tr><th>R@1↑</th><th>R@5↑</th><th>MedR↓</th><th>R@1↑</th><th>R@5↑</th><th>MedR↓</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>H</td><td>TEMOS</td><td>40.49</td><td>70.96</td><td>2.33</td><td>39.96</td><td>72.40</td><td>2.33</td></tr>
+              <tr><td>H</td><td>Guo et al.</td><td>52.48</td><td>89.86</td><td>1.39</td><td>52.00</td><td>89.87</td><td>1.38</td></tr>
+              <tr><td>H</td><td>MotionCLIP</td><td>46.24</td><td>80.47</td><td>1.88</td><td>44.76</td><td>77.83</td><td>2.03</td></tr>
+              <tr><td>H</td><td>TMR</td><td>67.16</td><td>91.43</td><td>1.04</td><td>67.97</td><td>91.70</td><td>1.03</td></tr>
+              <tr><td>H</td><td>MoPatches</td><td>73.08</td><td>93.61</td><td class="vmla-best">1.00</td><td>72.83</td><td>93.86</td><td class="vmla-best">1.00</td></tr>
+              <tr><td>H</td><td>LAVIMO</td><td>68.58</td><td>88.77</td><td>1.01</td><td>68.64</td><td>88.76</td><td>1.01</td></tr>
+              <tr><td>H</td><td>SGAR</td><td class="vmla-best">75.39</td><td class="vmla-best">95.69</td><td class="vmla-best">1.00</td><td class="vmla-best">76.00</td><td class="vmla-best">95.55</td><td class="vmla-best">1.00</td></tr>
+              <tr class="vmla-ours"><td>H+M+N+S</td><td>Ours (no M–T pairs)</td><td>51.28</td><td>86.02</td><td>1.45</td><td>51.73</td><td>87.41</td><td>1.42</td></tr>
+              <tr class="vmla-ours"><td>H+M+N+S</td><td>Ours + 5% M–T FT</td><td>67.18</td><td>94.02</td><td>1.01</td><td>67.88</td><td>94.48</td><td>1.01</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ===================== Qualitative results ===================== -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Qualitative Results</h2>
+
+      <div class="tabs is-centered is-toggle is-small vmla-tabs" role="tablist">
+        <ul>
+          <li class="is-active" data-tab="q-t2m"><a role="tab">Text → Motion</a></li>
+          <li data-tab="q-m2t"><a role="tab">Motion → Text</a></li>
+          <li data-tab="q-klg"><a role="tab">Effect of KLG</a></li>
+          <li data-tab="q-motionx"><a role="tab">Zero-shot: Motion-X</a></li>
+          <li data-tab="q-permo"><a role="tab">Zero-shot: Emotion</a></li>
+        </ul>
+      </div>
+
+      <div class="vmla-tab-panel is-active" id="q-t2m" role="tabpanel">
+        <figure class="vmla-figure">
+          <a href="static/images/fig/HumanML3D_visualization.jpg" target="_blank" rel="noopener" class="vmla-zoom"><img src="static/images/fig/HumanML3D_visualization.jpg" loading="lazy"
+               alt="Text-to-motion retrieval examples on HumanML3D, showing the top-4 retrieved motions per text query."></a>
+        <span class="vmla-zoom-hint">Tap to enlarge</span>
+          <figcaption>Text-to-motion retrieval on HumanML3D (top-4). The ground-truth motion (green) is ranked first for every query.
+            The orange "mirror twin" is the left–right mirrored version of the same motion.</figcaption>
+        </figure>
+      </div>
+
+      <div class="vmla-tab-panel" id="q-m2t" role="tabpanel">
+        <figure class="vmla-figure">
+          <a href="static/images/fig/HumanML3D_visualization_m2t.jpg" target="_blank" rel="noopener" class="vmla-zoom"><img src="static/images/fig/HumanML3D_visualization_m2t.jpg" loading="lazy"
+               alt="Motion-to-text retrieval examples on HumanML3D, showing the top-4 retrieved texts per motion query."></a>
+        <span class="vmla-zoom-hint">Tap to enlarge</span>
+          <figcaption>Motion-to-text retrieval on HumanML3D (top-4). The ground-truth caption (green bar) is retrieved first, and lower-ranked
+            texts remain semantically related.</figcaption>
+        </figure>
+      </div>
+
+      <div class="vmla-tab-panel" id="q-klg" role="tabpanel">
+        <figure class="vmla-figure">
+          <a href="static/images/fig/HumanML3D_KLG.jpg" target="_blank" rel="noopener" class="vmla-zoom"><img src="static/images/fig/HumanML3D_KLG.jpg" loading="lazy"
+               alt="Text-to-motion retrieval with and without KLG for queries about the right leg and backward steps."></a>
+        <span class="vmla-zoom-hint">Tap to enlarge</span>
+          <figcaption>Effect of KLG on text-to-motion retrieval. Without KLG, "kick right leg step back" retrieves the mirrored left-leg motion first
+            (GT rank 3), and "a person takes 3 steps backwards" places the ground truth at rank 30. With KLG, the ground truth rises to ranks 1 and 3.</figcaption>
+        </figure>
+      </div>
+
+      <div class="vmla-tab-panel" id="q-motionx" role="tabpanel">
+        <figure class="vmla-figure">
+          <a href="static/images/fig/Motion-X_visualization_ver2.jpg" target="_blank" rel="noopener" class="vmla-zoom"><img src="static/images/fig/Motion-X_visualization_ver2.jpg" loading="lazy"
+               alt="Zero-shot text-to-motion retrieval on Motion-X comparing VMLA and SGAR."></a>
+        <span class="vmla-zoom-hint">Tap to enlarge</span>
+          <figcaption>Zero-shot text-to-motion retrieval on Motion-X, which uses long and detailed descriptions. VMLA ranks the ground truth first
+            for both queries, while the supervised SGAR ranks it 28th and 8th.</figcaption>
+        </figure>
+      </div>
+
+      <div class="vmla-tab-panel" id="q-permo" role="tabpanel">
+        <figure class="vmla-figure">
+          <a href="static/images/fig/PerMo_visualization.jpg" target="_blank" rel="noopener" class="vmla-zoom"><img src="static/images/fig/PerMo_visualization.jpg" loading="lazy"
+               alt="Zero-shot emotion classification on PerMo-Emotion comparing the class probabilities of VMLA and SGAR."></a>
+        <span class="vmla-zoom-hint">Tap to enlarge</span>
+          <figcaption>Zero-shot emotion classification on PerMo-Emotion. VMLA predicts the correct emotion for all three motions,
+            while SGAR predicts "Strained" or "Surprising".</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BibTeX ===================== -->
   <section class="section" id="BibTeX">
     <div class="container is-max-desktop content">
       <div class="bibtex-header">
@@ -480,41 +519,32 @@
           <span class="copy-text">Copy</span>
         </button>
       </div>
-      <pre id="bibtex-code"><code>@article{YourPaperKey2024,
-  title={Your Paper Title Here},
-  author={First Author and Second Author and Third Author},
-  journal={Conference/Journal Name},
-  year={2024},
-  url={https://your-domain.com/your-project-page}
+      <pre id="bibtex-code"><code>@article{yokoyama2026motion,
+  title   = {Motion-Language Alignment Without Paired Motion-Text Supervision},
+  author  = {Yokoyama, Kaname and Ukita, Norimichi},
+  journal = {arXiv preprint arXiv:2612.06960},
+  year    = {2026}
 }</code></pre>
     </div>
-</section>
-<!--End BibTex citation -->
+  </section>
 
+  </main>
 
   <footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
-
-          <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-            Commons Attribution-ShareAlike 4.0 International License</a>.
-          </p>
-
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content">
+            <p>
+              This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>,
+              which was adopted from the <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a> project page.
+              This website is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+            </p>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</footer>
+  </footer>
 
-<!-- Statcounter tracking code -->
-  
-<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
-
-    <!-- End of Statcounter Code -->
-
-  </body>
-  </html>
+</body>
+</html>
