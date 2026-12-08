@@ -1,0 +1,8 @@
+# raw sources (not served)
+paper/
+fig/
+Qualitative_results/
+# local preview / tooling
+.preview.html
+__pycache__/
+.DS_Store
