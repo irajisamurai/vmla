@@ -151,7 +151,11 @@
     note.textContent = typeof tab.note === 'string' ? tab.note : (tab.note[state.dir] || '');
     strip.querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-pressed', String(i === state.idx)));
     const cur = strip.children[state.idx];
-    if (cur) cur.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+    // scroll the strip only horizontally; scrollIntoView would also scroll the page
+    if (cur) {
+      const r = cur.getBoundingClientRect(), sr = strip.getBoundingClientRect();
+      strip.scrollTo({ left: strip.scrollLeft + r.left - sr.left - (sr.width - r.width) / 2, behavior: 'smooth' });
+    }
     syncVideos();
   }
 
